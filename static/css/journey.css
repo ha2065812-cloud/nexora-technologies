@@ -1,0 +1,35 @@
+/* Education, Experience and Testimonials sections. */
+
+.journey-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+}
+
+.journey-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.journey-card__icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--gradient);
+  color: #fff;
+  box-shadow: 0 6px 18px var(--glow-purple);
+}
+
+.journey-card__icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.journey-card p {
+  margin: 0;
+  color: var(--text-muted);
+}

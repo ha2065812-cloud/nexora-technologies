@@ -1,0 +1,114 @@
+/* Hero section: text on one side, presenter stage + welcome board on the other. */
+
+.hero {
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.hero__grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 64rem) {
+  .hero__grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* ---------- Presenter stage ---------- */
+.presenter {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: end;
+  gap: 1rem;
+  min-height: 22rem;
+  padding: 1.5rem 1.25rem 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+/* The 3D canvas will replace .presenter__figure later; this stays as fallback. */
+.presenter__figure {
+  align-self: end;
+  display: flex;
+  justify-content: center;
+}
+
+.presenter__figure svg {
+  width: min(100%, 14rem);
+  animation: presenter-float 4s ease-in-out infinite;
+}
+
+@keyframes presenter-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.fig-skin { fill: #f2c9a0; }
+.fig-hair { fill: #2b2140; }
+.fig-shirt { fill: var(--accent-blue); }
+.fig-pants { fill: #2a3166; }
+.fig-shoes { fill: #151a3a; }
+
+/* ---------- Yellow welcome board ---------- */
+.board {
+  align-self: center;
+  margin: 0 0 2rem;
+  padding: 1.25rem 1rem;
+  border: 4px solid #b8860b;
+  border-radius: var(--radius-md);
+  background: #ffd93d;
+  color: #1a1a1a;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  transform: rotate(-1.5deg);
+}
+
+.board__welcome {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.board__name {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.board__role {
+  margin: 0;
+  font-size: clamp(0.75rem, 1.6vw, 0.95rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 30rem) {
+  .presenter {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding-top: 1.25rem;
+  }
+
+  .board {
+    order: -1;
+    margin-bottom: 1rem;
+  }
+}

@@ -1,0 +1,106 @@
+/* Contact section: intro text + form card. */
+
+.contact__grid {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 56rem) {
+  .contact__grid {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 3rem;
+  }
+}
+
+.contact__intro p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.contact-form:hover {
+  transform: none; /* keep the form still while typing */
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-strong);
+  color: var(--text);
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 9rem;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--glow-blue);
+}
+
+.field-error {
+  margin: 0;
+  color: #ff6b81;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+[data-theme="light"] .field-error {
+  color: #c4162f;
+}
+
+.alert {
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.alert--success {
+  border-color: #2fbf71;
+  background: rgba(47, 191, 113, 0.12);
+}
+
+.alert--error {
+  border-color: #ff6b81;
+  background: rgba(255, 107, 129, 0.12);
+}
+
+/* Honeypot: moved off-screen (not display:none, so simple bots still fill it). */
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}

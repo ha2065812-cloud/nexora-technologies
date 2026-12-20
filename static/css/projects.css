@@ -1,0 +1,61 @@
+/* Projects section: cards with a visual area, tech chips and link buttons. */
+
+.projects__grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-card__media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+.project-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.project-card__body p {
+  color: var(--text-muted);
+}
+
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.project-card__links .btn {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.92rem;
+}
+
+.btn.is-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.project-card .chips {
+  margin-bottom: 0.5rem;
+}

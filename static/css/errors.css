@@ -1,0 +1,35 @@
+/* Error pages (404 now, 500 in the next step). */
+
+.error-page {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  padding-block: clamp(4rem, 12vw, 9rem);
+  text-align: center;
+}
+
+.error-page__code {
+  margin: 0;
+  font-size: clamp(5rem, 22vw, 10rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.error-page h1 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.error-page p {
+  max-width: 32rem;
+  color: var(--text-muted);
+}
+
+.error-page .btn {
+  margin-top: 1rem;
+}

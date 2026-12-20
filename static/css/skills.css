@@ -1,0 +1,36 @@
+/* Skills section: grouped cards with skill chips. */
+
+.skills__grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.skill-group h3 {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-strong);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.chip:hover {
+  border-color: var(--accent-blue);
+  transform: translateY(-2px);
+}

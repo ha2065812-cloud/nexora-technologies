@@ -1,0 +1,57 @@
+/* Design tokens: every color, size and font is defined once, here. */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #070b1a;
+  --bg-elevated: #0d1330;
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-strong: rgba(255, 255, 255, 0.09);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #f5f7ff;
+  --text-muted: #a9b1d6;
+  --accent-blue: #4f8cff;
+  --accent-purple: #9b7bff;
+  --gradient: linear-gradient(135deg, #2f6fe4 0%, #7c3aed 100%);
+  --gradient-text: linear-gradient(135deg, #6ea8ff 0%, #b79cff 100%);
+  --header-bg: rgba(7, 11, 26, 0.72);
+  --glow-blue: rgba(79, 140, 255, 0.22);
+  --glow-purple: rgba(124, 58, 237, 0.2);
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  --focus: #8fb6ff;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f7fd;
+  --bg-elevated: #ffffff;
+  --surface: rgba(255, 255, 255, 0.75);
+  --surface-strong: rgba(255, 255, 255, 0.95);
+  --border: rgba(15, 23, 60, 0.14);
+  --text: #0b1022;
+  --text-muted: #454e7a;
+  --accent-blue: #2a5bd7;
+  --accent-purple: #6d28d9;
+  --gradient: linear-gradient(135deg, #2f6fe4 0%, #7c3aed 100%);
+  --gradient-text: linear-gradient(135deg, #2a5bd7 0%, #6d28d9 100%);
+  --header-bg: rgba(245, 247, 253, 0.8);
+  --glow-blue: rgba(79, 140, 255, 0.18);
+  --glow-purple: rgba(124, 58, 237, 0.12);
+  --shadow: 0 10px 30px rgba(20, 30, 80, 0.12);
+  --focus: #2a5bd7;
+}
+
+:root {
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --container: 72rem;
+  --gutter: 1.25rem;
+  --header-h: 4.5rem;
+
+  --radius-sm: 0.6rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
